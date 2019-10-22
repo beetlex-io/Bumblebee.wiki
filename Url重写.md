@@ -22,7 +22,7 @@
 
 ![image](https://user-images.githubusercontent.com/2564178/67292473-9a19a100-f515-11e9-8e48-821ea603bf7c.png)
 ## 配置
-`Url`重写需要根据自己的情况进行配置样重写规则，配置也比较简单
+`Url`重写需要根据自己的情况进行配置重写规则，配置也比较简单
 ``` json
 {
     "Rewrite": [
