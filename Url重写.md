@@ -21,3 +21,27 @@
 运行程序后进行配置管理工具的插件管理页面，可以看到`Url`重写插件，组件默认是启用
 
 ![image](https://user-images.githubusercontent.com/2564178/67292473-9a19a100-f515-11e9-8e48-821ea603bf7c.png)
+## 配置
+`Url`重写需要根据自己的情况进行配置样重写规则，配置也比较简单
+``` json
+{
+    "Rewrite": [
+        {
+            "Url": "/home/{action}",
+            "Rewrite": "/api/{action}"
+        },
+        {
+            "Url": "/__system/bumblebee/config/{0}.html",
+            "Rewrite": "/__system/bumblebee/pluginsconfig.html"
+        },
+        {
+            "Url": "/api/customers/{count}",
+            "Rewrite": "/customers/{count}"
+        }
+    ]
+}
+
+```
+可以根据实际情况配置多组重写规则，规则配置保存后会即时生效无须重启服务。
+## 使用注意
+其他涉及的到`Url`配置处理的插件都是依据重写前的`Url`规则
