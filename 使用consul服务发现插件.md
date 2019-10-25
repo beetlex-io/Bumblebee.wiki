@@ -40,7 +40,7 @@
 配置完成后只需要启用插件即可
 
 ## 注册要求
-```
+``` csharp
 Dictionary<string, string> meta = new Dictionary<string, string>();
 meta.Add("path", "^/home.*");
 client.Agent.ServiceDeregister("api_test1").Wait();
